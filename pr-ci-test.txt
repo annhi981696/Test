@@ -1,0 +1,2 @@
+Đây là file test cho PR kiểm tra CI.
+Thời gian: 2026-12-06
